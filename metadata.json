@@ -1,0 +1,6 @@
+{
+  "name": "HUNTER ROBLOX AI",
+  "description": "One idea. One click. Infinite stories. Automated AI-powered Roblox-style viral video production studio with scriptwriting, 3D character sheets, video generation, voice acting, music, subtitles, editor, and MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
